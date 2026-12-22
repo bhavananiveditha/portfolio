@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College ID Card</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #e8eef7;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .id-card {
+            width: 350px;
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        .header {
+            background: #142d5c;
+            color: white;
+            padding: 20px 10px;
+        }
+
+        .header h2 {
+            font-size: 20px;
+            margin-bottom: 5px;
+        }
+
+        .header p {
+            font-size: 12px;
+        }
+
+        .photo {
+            margin: 20px auto;
+            width: 120px;
+            height: 130px;
+            border: 4px solid #142d5c;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .details {
+            padding: 10px 25px 25px;
+            text-align: left;
+        }
+
+        .details p {
+            font-size: 15px;
+            margin: 15px 0;
+            color: #333;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 8px;
+        }
+
+        .details span {
+            font-weight: bold;
+            color: #142d5c;
+        }
+
+        .footer {
+            background: #142d5c;
+            color: white;
+            padding: 12px;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="id-card">
+
+        <div class="header">
+            <h2>ABC ENGINEERING COLLEGE</h2>
+            <p>Student Identity Card</p>
+        </div>
+
+        <div class="photo">
+            <img src="student.jpg" alt="Student Photo">
+        </div>
+
+        <div class="details">
+
+            <p><span>Name:</span> Rahul Kumar</p>
+
+            <p><span>Roll No:</span> 23A91A0501</p>
+
+            <p><span>Section:</span> CSE - A</p>
+
+            <p><span>College:</span> ABC Engineering College</p>
+
+        </div>
+
+        <div class="footer">
+            <p>Valid Student ID Card</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
